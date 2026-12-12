@@ -246,7 +246,7 @@ Found on the web on 2026-11-12, **not checked against a physical tag**. Treat ev
 - There is no AirTag API. Tracking happens in Find My; the app only records which tag went where.
 
 **Other equipment items**
-- [ ] Suggested projects: a new field on `equipment`, edited on the add/edit item pages and shown in the catalog.
+- [x] Suggested projects: **no separate field** (decided 2026-12-11). Admins write them into the item's existing description. Nothing to build.
 - [ ] Schedule `send-scheduled-reminders` daily (see [One-time setup](#one-time-setup), step 6). The function already sends 7 days before the due date, on the due date, and when overdue.
 - [ ] Keep: optional and required add-ons, as they are.
 
