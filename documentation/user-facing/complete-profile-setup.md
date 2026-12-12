@@ -1,6 +1,6 @@
 # Complete profile setup
 
-After creating an account for the first time (as an admin or as a member) with Synaptech HMS, you are required to fill in the following information to complete your profile
+After creating an account for the first time (as an admin or as a member) with the VR/AR Hardware Portal, you are required to fill in the following information to complete your profile
 
 
 <img width="50%" src="../../public/docs/setup-profile.png"></img>

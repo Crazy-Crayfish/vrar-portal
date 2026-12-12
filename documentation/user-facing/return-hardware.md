@@ -2,7 +2,7 @@
 
 This guide outlines how to return hardware as a non-admin user.
 
-1. Go to the HMS home dashboard
+1. Go to the portal's home dashboard
 
 
 <img width="50%" src="../../public/docs/user-dashboard.png"></img>
