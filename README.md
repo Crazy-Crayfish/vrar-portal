@@ -1,9 +1,7 @@
-> **Fork in progress.** This repository is being turned into the hardware checkout and room reservation site for the UW **VR/AR committee**, a separate organisation from Synaptech. The description, screenshots and usage guides below still describe the original Synaptech HMS and will be updated as the fork's features land. For the agreed scope, see [AGENTS.md → This is a fork](AGENTS.md#this-is-a-fork).
+> **Fork in progress.** This repository is the hardware checkout and room reservation site for the UW **VR/AR committee**, a separate organisation from Synaptech. It is live, but the logo, the preview screenshot and the screenshots in the guides still show Synaptech's branding, and room reservations are not built yet. For the agreed scope and current status, see [AGENTS.md → This is a fork](AGENTS.md#this-is-a-fork).
 
-<img width="25%" src="public/synaptech-logo.png"></img>
-
-# Hardware Management System (HMS)
-One of Synaptech's missions at UW is to increase access to neurotechnology education through workshops, labs, and hackathons, and by letting students borrow research-grade equipment for their own projects, from EEG and VR to microcontrollers and everything in between. Synaptech HMS is the system that manages that equipment. Members browse available hardware, request a loan, and sign a loan agreement; admins review and approve the request; and everything from pickup to return is tracked with barcode scanning, automated emails, and a full audit trail.
+# VR/AR Hardware Portal
+The VR/AR Hardware Portal is how the UW VR/AR committee lends out its equipment. Members browse available hardware, request a loan, complete the training for it and sign a loan agreement; admins review and approve the request and record which AirTag goes out with the hardware; and everything from pickup to return is tracked with barcode scanning (UW-issued tags), automated emails, and a full audit trail. Room reservations are planned.
 
 <img width="100%" src="public/admin-user-dashboard-preview.png"></img>
 
@@ -36,6 +34,7 @@ One of Synaptech's missions at UW is to increase access to neurotechnology educa
   - [Manage all hardware loans](documentation/admin-facing/manage-all-hardware-loans.md)
 - Inventory
   - [Manage inventory (add / edit items)](documentation/admin-facing/manage-inventory.md)
+  - [Manage AirTags](documentation/admin-facing/manage-airtags.md)
   - [Run an inventory audit](documentation/admin-facing/run-inventory-audit.md)
 - Email
   - [Manage automated email content](documentation/admin-facing/manage-automated-email-content.md)
@@ -66,6 +65,7 @@ Run the following commands with the corresponding API key value.
 ```
 npx supabase secrets set RESEND_API_KEY=
 npx supabase secrets set EMAIL_FROM_ADDRESS="<sender name> <address@your-verified-domain>"
+npx supabase secrets set EMAIL_ARCHIVE_CC=<committee inbox>   # must match EMAIL_ARCHIVE_ADDRESS in src/lib/org.ts
 ```
 #### 4. Build & run
 ```bash

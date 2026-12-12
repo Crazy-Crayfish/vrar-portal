@@ -196,7 +196,7 @@ select
 - [ ] A new email footer image, at the same 661×121 proportions `signature.ts` assumes. Upload it to the `email-assets` bucket and point `EMAIL_FOOTER_IMAGE_URL` at it.
 - [ ] Optional: rename the `hms_welcomed` and `hms_chunk_reload_at` storage keys (`WelcomePage.tsx`, `main.tsx`). On a new domain they're harmless.
 - [ ] Optional: new fonts and colours (Bungee, Rubik, the brand blue and navy). If changed, change them in `src/styles.css` and `loanAgreementPdf.ts` together, since the PDF matches the screen.
-- [ ] The README (description, screenshot, logo), `documentation/` and the screenshots in `public/docs/`. Update each one as the screen it describes changes.
+- [ ] The README (description, screenshot, logo), `documentation/` and the screenshots in `public/docs/`. Update each one as the screen it describes changes. *Partly done 2026-12-11:* the README's title, description, banner, AirTags link and secrets step, and the "HMS"/Synaptech wording and login URL in the member guides, are the committee's now; the README's Synaptech logo image is removed. **Still open:** the README's preview screenshot (`public/admin-user-dashboard-preview.png`) and the screenshots in `public/docs/` still show Synaptech's branding and need retaking once the logo exists; and the README's **License** section still names Synaptech RSO as the owner, which is a legal wording for the committee to decide, not something to guess.
 
 **Remove label making.** Units carry UW-issued barcodes, so the app no longer prints its own labels.
 - [x] Remove the add-item labels step, the replacement-label page and the get-labels browse/product pages, with their routes and `ROUTE_TITLES` entries.

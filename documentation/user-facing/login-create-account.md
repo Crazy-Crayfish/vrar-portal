@@ -1,6 +1,6 @@
 # Login
 
-1. Navigate to https://hardware.synaptechuw.org
+1. Navigate to https://vrar-portal.arvrcommittee.workers.dev
 
    
 <img width="50%" src="../../public/docs/welcome-landing-page.png"></img>
